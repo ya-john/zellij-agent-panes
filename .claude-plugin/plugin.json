@@ -1,0 +1,6 @@
+{
+  "name": "zellij-agent-panes",
+  "version": "0.3.0",
+  "description": "Opens a zellij pane per subagent showing its live activity, and closes it when the subagent finishes.",
+  "license": "MIT"
+}

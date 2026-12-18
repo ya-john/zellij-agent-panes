@@ -1,0 +1,6 @@
+{
+  "name": "zellij-agent-panes",
+  "description": "A zellij pane for every Claude Code subagent, closed when it finishes.",
+  "owner": { "name": "ya-john" },
+  "plugins": [{ "name": "zellij-agent-panes", "source": "./" }]
+}
